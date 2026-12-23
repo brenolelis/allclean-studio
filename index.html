@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All Clean Studio — Lavagem de Sofás</title>
-<meta name="description" content="Lavagem e higienização de sofás, tapetes, poltronas e cadeiras a domicílio. Tabela de preços e contato no WhatsApp.">
+<meta name="description" content="Lavagem e higienização de sofás, tapetes, poltronas e cadeiras a domicílio. Tabela de preços por assento e contato no WhatsApp.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--navy:#0E2A47;--navy2:#123356;--cyan:#22D3EE;--white:#F8FAFC;--muted:#9DB4C9;--line:rgba(255,255,255,.12)}
@@ -24,10 +24,15 @@ section{margin-top:44px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);margin-top:8px;flex:0 0 auto}
 .svc b{display:block;font-size:17px;font-weight:700}
 .svc p{color:var(--muted);font-size:14px;margin-top:2px}
-.price{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.price .name{font-size:16px;font-weight:600}
-.price .val{font-size:19px;font-weight:800;color:var(--white);white-space:nowrap}
-.imp{color:var(--muted);font-size:13px;margin-top:4px}
+.price{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.price .lbl{flex:1 1 auto}
+.price .name{font-size:16px;font-weight:700;display:block}
+.price .unit{display:inline-block;margin-top:6px;color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(34,211,238,.5);border-radius:999px;padding:3px 9px}
+.price .val{font-size:19px;font-weight:800;color:var(--white);white-space:nowrap;text-align:right}
+.price .val em{display:block;font-style:normal;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.04em;margin-top:4px}
+.imp{color:var(--muted);font-size:13px;margin-top:10px}
+.notice{background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.45);border-radius:12px;padding:14px 16px;margin-bottom:14px;font-size:15px;color:var(--white);font-weight:600}
+.notice b{color:var(--cyan)}
 .note{margin-top:14px;font-size:13px;color:var(--muted);border-left:3px solid var(--cyan);padding-left:12px}
 .step{display:flex;gap:14px;margin-bottom:14px}
 .step .n{width:28px;height:28px;border-radius:50%;background:var(--cyan);color:var(--navy);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
@@ -64,19 +69,26 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:v
 
 <section>
 <h2>Tabela de preços</h2>
-<div class="card"><div class="price"><span class="name">Lugar no sofá (fixo)</span><span class="val">R$ 70,00</span></div><div class="imp">Com impermeabilização: R$ 87,50</div></div>
-<div class="card"><div class="price"><span class="name">Lugar no sofá (almofada removível)</span><span class="val">R$ 90,00</span></div><div class="imp">Com impermeabilização: R$ 112,50</div></div>
-<div class="card"><div class="price"><span class="name">Poltrona</span><span class="val">R$ 80,00</span></div><div class="imp">Com impermeabilização: R$ 100,00</div></div>
-<div class="card"><div class="price"><span class="name">Cadeira</span><span class="val">R$ 60,00</span></div><div class="imp">Com impermeabilização: R$ 75,00</div></div>
-<div class="card"><div class="price"><span class="name">Tapete (por m²)</span><span class="val">R$ 70,00</span></div><div class="imp">Com impermeabilização: R$ 87,50</div></div>
-<div class="card"><div class="price"><span class="name">Higienização interna automotiva</span><span class="val">R$ 500,00</span></div><div class="imp">Com impermeabilização: R$ 625,00</div></div>
+<div class="notice"><b>Atenção:</b> os valores de sofá são <b>por assento</b>, não pelo sofá inteiro. Exemplo: um sofá de 3 lugares tem 3 assentos.</div>
+<div class="card">
+<div class="price"><div class="lbl"><span class="name">Sofá com almofada fixa</span><span class="unit">por assento</span></div><span class="val">R$ 70,00<em>cada assento</em></span></div>
+<div class="imp">Com impermeabilização: R$ 87,50 por assento</div>
+</div>
+<div class="card">
+<div class="price"><div class="lbl"><span class="name">Sofá com almofada removível</span><span class="unit">por assento</span></div><span class="val">R$ 90,00<em>cada assento</em></span></div>
+<div class="imp">Com impermeabilização: R$ 112,50 por assento</div>
+</div>
+<div class="card"><div class="price"><div class="lbl"><span class="name">Poltrona</span></div><span class="val">R$ 80,00</span></div><div class="imp">Com impermeabilização: R$ 100,00</div></div>
+<div class="card"><div class="price"><div class="lbl"><span class="name">Cadeira</span></div><span class="val">R$ 60,00</span></div><div class="imp">Com impermeabilização: R$ 75,00</div></div>
+<div class="card"><div class="price"><div class="lbl"><span class="name">Tapete (por m²)</span></div><span class="val">R$ 70,00</span></div><div class="imp">Com impermeabilização: R$ 87,50</div></div>
+<div class="card"><div class="price"><div class="lbl"><span class="name">Higienização interna automotiva</span></div><span class="val">R$ 500,00</span></div><div class="imp">Com impermeabilização: R$ 625,00</div></div>
 <p class="note">Impermeabilização: acréscimo de 25% sobre o valor da lavagem.</p>
 </section>
 
 <section>
 <h2>Como funciona</h2>
-<div class="step"><span class="n">1</span><p><b>Chame no WhatsApp</b>Envie uma foto do sofá e diga quantos lugares ele tem.</p></div>
-<div class="step"><span class="n">2</span><p><b>Combinamos dia e horário</b>Confirmamos o valor e agendamos o atendimento.</p></div>
+<div class="step"><span class="n">1</span><p><b>Chame no WhatsApp</b>Envie uma foto do sofá e diga quantos assentos ele tem.</p></div>
+<div class="step"><span class="n">2</span><p><b>Combinamos dia e horário</b>Confirmamos o valor final e agendamos o atendimento.</p></div>
 <div class="step"><span class="n">3</span><p><b>Fazemos na sua casa</b>Higienização no local, com produto e equipamento próprios.</p></div>
 </section>
 
